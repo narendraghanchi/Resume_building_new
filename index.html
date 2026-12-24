@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Resume Builder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1 class="app-title">Simple Resume Builder</h1>
+
+  <main>
+    <!-- Part 1: Form -->
+    <form id="resumeForm">
+      <label>Name <input id="name" required></label>
+      <label>Email <input id="email" type="email" required></label>
+      <label>Phone <input id="phone" type="tel" required></label>
+      <label>Career Objective <textarea id="objective"></textarea></label>
+      <label>Education <textarea id="education" placeholder="BCA, XYZ College, 2027"></textarea></label>
+      <label>Skills <input id="skills" placeholder="HTML, CSS, JavaScript"></label>
+      <label>Work Experience <textarea id="experience"></textarea></label>
+      <label>Projects <textarea id="projects"></textarea></label>
+      <button type="submit">Generate Resume</button>
+    </form>
+
+    <!-- Part 2: Resume preview -->
+    <section>
+      <div id="resume" class="hidden">
+        <h2 id="r-name"></h2>
+        <p id="r-contact"></p>
+
+        <div class="block"><h3>Career Objective</h3><p id="r-objective"></p></div>
+        <div class="block"><h3>Education</h3><p id="r-education"></p></div>
+        <div class="block"><h3>Skills</h3><p id="r-skills"></p></div>
+        <div class="block"><h3>Work Experience</h3><p id="r-experience"></p></div>
+        <div class="block"><h3>Projects</h3><p id="r-projects"></p></div>
+      </div>
+      <button id="printBtn" class="hidden">Download / Print PDF</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
